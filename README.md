@@ -124,11 +124,7 @@ word"><br/><br/></span></div>
 </div>
 ```
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-04 161429.png>)
-
-![alt text](<Screenshot 2026-12-04 161351.png>)
-
-![alt text](<Screenshot 2026-12-04 161407-1.png>)
+![alt text](<Screenshot 2026-12-04 161429.png>)![alt text](<Screenshot 2026-12-04 161351.png>)![alt text](<Screenshot 2026-12-04 161407-1.png>)
 
 
 ## RESULT:
